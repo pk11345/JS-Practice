@@ -179,3 +179,60 @@
 //  else{
 //     alert("number should be above 0 and positive")
 //  }
+
+
+// repest hello using do while
+
+// let i = 0
+// do{
+//     alert("hello")
+//     i++
+// }
+// while(i<5)
+
+
+// Guess the number
+
+// let random = Math.floor(Math.random()*10)+1
+// let guess = 0
+
+// while(guess!==random){
+    
+//     guess = Number(prompt("Enter a number between 1-10"))
+
+//     if(guess<random){
+//         console.log("number is too low")
+//     }
+//     else if(guess>random){
+//         console.log("number is too high")
+//     }
+//     else{
+//         console.log("you won")
+//     }
+// }
+
+
+// sasta calculator
+
+let operator = Number(prompt("Enter 1 for +, 2 for -, 3 for * and 4 for / "))
+while(operator!==0){
+let a = Number(prompt("Enter first value"))
+let b = Number(prompt("Enter second value"))
+
+if(operator===1){
+    console.log(a+b)
+}
+else if(operator===2){
+    console.log(a-b)
+}
+else if(operator===3){
+    console.log(a*b)
+}
+else if(operator===4){
+    console.log(a/b)
+}
+else{
+    console.log("no operator")
+}
+operator = Number(prompt("Enter again (1 +, 2 -, 3 *, 4 /, 0 exit)"))
+}
