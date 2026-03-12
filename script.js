@@ -1,5 +1,6 @@
 //bijli bill unit program
 
+
 // let unit = Number(prompt("Enter electricity unit"))
 // let amount=0
 
@@ -214,25 +215,422 @@
 
 // sasta calculator
 
-let operator = Number(prompt("Enter 1 for +, 2 for -, 3 for * and 4 for / "))
-while(operator!==0){
-let a = Number(prompt("Enter first value"))
-let b = Number(prompt("Enter second value"))
+// let operator = Number(prompt("Enter 1 for +, 2 for -, 3 for * and 4 for / "))
+// while(operator!==0){
+// let a = Number(prompt("Enter first value"))
+// let b = Number(prompt("Enter second value"))
 
-if(operator===1){
-    console.log(a+b)
-}
-else if(operator===2){
-    console.log(a-b)
-}
-else if(operator===3){
-    console.log(a*b)
-}
-else if(operator===4){
-    console.log(a/b)
-}
-else{
-    console.log("no operator")
-}
-operator = Number(prompt("Enter again (1 +, 2 -, 3 *, 4 /, 0 exit)"))
-}
+// if(operator===1){
+//     console.log(a+b)
+// }
+// else if(operator===2){
+//     console.log(a-b)
+// }
+// else if(operator===3){
+//     console.log(a*b)
+// }
+// else if(operator===4){
+//     console.log(a/b)
+// }
+// else{
+//     console.log("no operator")
+// }
+// operator = Number(prompt("Enter again (1 +, 2 -, 3 *, 4 /, 0 exit)"))
+// }
+
+
+// Pattern Programing
+let prompt = require('prompt-sync')();   // it takes input in node terminal, install- npm i prompt-sync
+
+// let a = prompt("Enter a number ")
+// process.stdout.write(a)
+
+
+// let n = Number(prompt("Enter a number "))
+
+// for(let i = 0; i<=n; i++){
+//     process.stdout.write("* ")
+// }
+
+/* Q-1  print this -  * * * * *
+                 * * * * *
+                 * * * * *
+                 * * * * *
+                 * * * * *     
+    */
+
+// let n = Number(prompt("Enter a number "))
+
+// for(let i =1; i<=n; i++){
+//     for(let j =1; j<=n;j++){
+//         process.stdout.write("* ")
+//     }
+//     console.log()
+// }
+
+/* Q-2  print this right angle triangle -
+
+ *
+ * *
+ * * *
+ * * * *
+ * * * * * 
+ 
+ */
+
+// let n = Number(prompt("Enter a number "))
+
+// for(let i=1; i<=n; i++){
+//     for(let j=1; j<=i;j++){
+//         process.stdout.write("* ")
+//     }
+//     console.log()
+// }
+
+
+/* Q-3 print this -
+
+1
+1 2
+1 2 3
+1 2 3 4
+1 2 3 4 5
+
+  */
+
+// let n = Number(prompt("Enter a number "))
+
+// for(let i=1; i<=n; i++){
+//     for(let j=1; j<=i;j++){
+//         process.stdout.write(j +" ")
+//     }
+//     console.log()
+// }
+
+
+/* Q-4  print this - 
+
+A
+A B
+A B C
+A B C D
+A B C D E
+
+ */
+
+// let n = Number(prompt("Enter a number "))
+
+// for(let i=1; i<=n; i++){
+//     let ascii =65
+//     for(let j=1; j<=i;j++){
+//         process.stdout.write(String.fromCharCode(ascii) +" ")
+//         ascii++
+//     }
+//     console.log()
+// }
+
+
+
+/* Q-5 print inverted right angle triangle -
+
+* * * * *
+* * * * 
+* * *
+* *
+*
+
+ */
+
+// let n = Number(prompt("Enter a number "))
+
+// for(let i=n; i>=1; i--){
+//     for(let j=1; j<=i;j++){
+//         process.stdout.write("* ")
+//     }
+//     console.log()
+// }   
+ // or  
+
+//  for(let i=1; i<=n; i++){
+//     for(let j=1; j<=n-i+1;j++){
+//         process.stdout.write("* ")
+//     }
+//     console.log()
+// }
+
+/* Q-5  Mirror right angle triangle 
+
+        *
+      * *
+    * * *
+  * * * *
+* * * * *
+
+ */
+// let n = Number(prompt("Enter a number "))
+
+// for(let i = 1; i<=n; i++){
+//     for(let j = 1; j<=n-i; j++){
+//         process.stdout.write("  ")
+//     }
+//     for(let k = 1; k<=i; k++){
+//         process.stdout.write("* ")
+//     }
+//     console.log()
+// }
+
+/* Q-6  print triangle -
+(-) -> represents spaces 
+
+- - - - * - - - -
+- - - * * * - - -
+- - * * * * * - -
+- * * * * * * * -
+* * * * * * * * *
+ */
+
+// let n = Number(prompt("Enter number "))
+
+// for(let i =1; i<=n; i++){
+//     for(let j =1; j<=n-i; j++){
+//         process.stdout.write("  ")
+//     }
+//     for(let k =1; k<=(i*2)-1;k++){
+//         process.stdout.write("* ")
+//     }
+//     for(let j =1; j<=n-i; j++){
+//         process.stdout.write("  ")
+//     }
+//     console.log()
+// }
+
+/* Q-7 Print X pattern  
+ */
+
+// let n = Number(prompt("Enter a Number "))
+
+// for(let i=1; i<=n; i++){
+//   for(let j=1; j<=n;j++){
+//     if(i==j||i+j==n+1){
+//     process.stdout.write("* ")
+//     }
+//     else{
+//       process.stdout.write("  ")
+//     }
+//   }
+//   console.log()
+// }
+
+
+
+// Array  
+
+/* Q 1 - find the max in array */
+
+// let arr = [10,2,40,20,8]
+
+// let max = arr[0]
+
+// for(let i =1; i<=arr.length; i++){
+//   if(max<arr[i]){
+//     max=arr[i]
+//   }
+// }
+// console.log("max is", max)
+
+
+/* Q 2 - find the second max in array */
+
+// let arr = [10,30,50,43,29,64,49,60]
+
+// let max = Math.max(arr[0], arr[1])
+// let sMax = Math.min(arr[0],arr[1])
+
+// for(let i =2; i<=arr.length; i++){
+//   if(arr[i]>max){
+//     sMax=max
+//     max =arr[i]
+//   }
+//   else if(arr[i]>sMax){
+//     sMax=arr[i]
+//   }
+// }
+// console.log(sMax)
+
+
+/* Q 3 - reverse an array */
+
+// let arr = [10,20,30,40]
+
+// let temp = new Array(arr.length)
+// let j =0
+
+// for(let i =arr.length-1; i>=0; i--){
+//   temp[j]= arr[i]
+//   j++
+// }
+// console.log(temp)
+
+//second method
+
+// let i = 0
+// let j= arr.length-1
+
+// while(i<j){
+//   let temp = arr[i]
+//   arr[i]= arr[j]
+//   arr[j]=temp
+//   i++
+//   j--
+// }
+// console.log(arr)
+
+
+/* Q 4 - move every 0 to the left  and 1 to the right in the given array  */
+
+// let arr = [0,1,0,1,0,0,1,0,1]
+
+// let i =0
+// let j =0
+
+// while(i<arr.length){
+//   if(arr[i]==0){
+//     let temp = arr[i]
+//     arr[i] = arr[j]
+//     arr[j]=temp
+//     j++
+//   }
+//   i++
+// }
+// console.log(arr)
+
+
+// ADVANCE ARRAY 
+
+/* Q 5 - Left rotation by 1 element  */
+
+// let arr = [1,2,3,4,5]
+
+// let copy =arr[0]
+
+// for(let i = 0; i<=arr.length-1; i++){
+//   arr[i] = arr[i+1]
+// }
+// arr[arr.length-1] = copy
+
+// console.log(arr)
+
+
+/* Q 6 - Right rotation by 1 element  */
+
+// let arr = [1,2,3,4,5]
+
+// let copy =arr[arr.length-1]
+
+// for(let i = arr.length-1; i>0; i--){
+//   arr[i] = arr[i-1]
+// }
+// arr[0] = copy
+
+// console.log(arr)
+
+
+/* Q 6 - Left and Right rotation by k element  */
+
+//left
+
+
+// let arr = [1,2,3,4,5]
+// let k = Number(prompt("Enter the number of step you want to be rotated "))
+
+// for(let j=0;j<k;j++){
+
+// let copy =arr[0]
+
+// for(let i = 0; i<=arr.length-1; i++){
+//   arr[i] = arr[i+1]
+// }
+// arr[arr.length-1] = copy
+// }
+
+// console.log(arr)
+
+// above method is kaam chlau but not efficient
+
+// Efficient method --
+
+// let arr = [1,2,3,4,5]
+// let temp = new Array(arr.length)
+
+// let k = Number(prompt("Enter K value "))
+// k =k%arr.length
+
+// for(let i=0; i<=arr.length-1; i++){
+//   temp[i] = arr[(i+k)%arr.length]
+// }
+// console.log(temp)
+
+
+// Right rotation -- 
+
+// let arr = [1,2,3,4,5]
+// let temp = new Array(arr.length)
+
+// let k = Number(prompt("Enter K value "))
+// k =k%arr.length
+
+// for(let i=arr.length-1; i>=0; i--){
+//   temp[(i+k)%arr.length] = arr[i]
+// }
+// console.log(temp)
+
+// this method is also not very efficient 
+
+// Another method using block swap algo wiht two pointer algo --
+
+// Left rotation
+
+// let arr = [1,2,3,4,5]
+
+// let k = Number(prompt("Enter K value "))
+// k =k%arr.length
+
+// reverse(0,k-1)
+// reverse(k,arr.length-1)
+// reverse(0,arr.length-1)
+
+// console.log(arr)
+
+// function reverse(i,j){
+//   while(i<j){
+//     let temp = arr[i]
+//     arr[i] = arr[j]
+//     arr[j] = temp
+//     i++
+//     j--
+//   }
+// }
+
+
+// Right rotation -- 
+
+// let arr = [1,2,3,4,5]
+
+// let k = Number(prompt("Enter K value "))
+// k =k%arr.length
+
+// reverse(0,arr.length-1)
+// reverse(0,k-1)
+// reverse(k,arr.length-1)
+
+// console.log(arr)
+
+// function reverse(i,j){
+//   while(i<j){
+//     let temp = arr[i]
+//     arr[i] = arr[j]
+//     arr[j] = temp
+//     i++
+//     j--
+//   }
+// }
